@@ -1,0 +1,15 @@
+div{
+    height: 200px;
+    width: 200px;
+    background: teal;
+    animation: ani 10s ease-in-out 3s infinite;
+}
+
+@keyframes ani {
+    0%{
+       transform: rotate(0deg);
+    }
+    100%{
+    transform: rotate(3600deg);
+    }
+}

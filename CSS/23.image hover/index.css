@@ -1,0 +1,46 @@
+*{
+    padding: 0px;
+    margin: opx;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+section img{
+    height: 300px;
+    width: 250px;
+    object-fit: cover;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: all 2s;
+    filter: grayscale(100%);
+    overflow: hidden;
+}
+.bio{
+    position: absolute;
+    top: 200px;
+    font-size: 26px;
+    font-weight: 900;
+    opacity: 1;
+}
+img:hover ~ .bio{
+    opacity: 1;
+    color: white;
+    
+}
+.occupation{
+    font-size: 16px;
+    font-weight: 200;
+}
+.dercription{
+    position: relative;
+    width: 200px;
+    font-size: 16px;
+    font-weight: 200;   
+}
+.rating{
+    font-size: 16px;
+    font-weight: 200;  
+}

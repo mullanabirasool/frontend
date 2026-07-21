@@ -1,0 +1,29 @@
+.google {
+    height: 250px;
+    width: 250px;
+    border-bottom:50px solid green;
+    border-top:50px solid red;
+    border-right:50px solid blue ;
+    border-left:50px solid yellow;
+    border-radius: 50%;
+    position: relative;
+}
+.google::before  {
+    content: "";
+    position: absolute;
+    background: blue;
+    height: 50px;
+    width: 110px;
+    /* border: 1px solid; */
+    top: 50%;
+    right:0px;
+    transform: translateY(-50%);
+}
+.google::after {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    border-top: 200px solid transparent;
+    border-right: 200px solid white;
+}

@@ -1,0 +1,8 @@
+h1{
+    border-top: 10px solid red;
+    border-right: 10px dotted blue;
+    border-bottom: 10px dashed green;
+    border-left: 10px double orange;
+    padding: 100px 50px 25px 0px;
+    margin: 100px 50px 25px 0px;
+}

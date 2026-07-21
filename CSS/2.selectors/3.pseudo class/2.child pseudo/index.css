@@ -1,0 +1,17 @@
+p:first-child{
+    color: blue;
+}
+
+p:last-child{
+    color:crimson;
+}
+
+span:first-of-type{
+    color: green;
+}
+span:last-of-type{
+    color: blueviolet;
+}
+span:nth-child(4){
+    color: red;
+}

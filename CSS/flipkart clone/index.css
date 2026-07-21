@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+
+
+   
+}
+.left_half_nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+   
+   
+}
+.flipart-icon{
+    border-radius: 10px;
+    background-color: yellow;
+}
+.minutes-icon{
+ border-radius: 10px;
+    background-color: rgb(226, 223, 223);
+}
+.Travel-icon{
+     border-radius: 10px;
+    background-color: rgb(226, 223, 223);
+}
+
+.right-half-nav{
+    display: flex;
+}

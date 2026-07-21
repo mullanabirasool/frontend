@@ -1,0 +1,25 @@
+section{
+    height: 100px;
+    width: 100%;
+    background: black;
+    color: white;
+    -webkit-box-reflect: below -10px linear-gradient(transparent,black);
+    
+}
+
+span{
+    font-size: 100px;
+    font-weight: 900;
+    animation:waves  1s  infinite;
+    animation-delay: calc(0.1s*var(--item));
+    display: inline-block;
+}
+@keyframes waves {
+    0%{
+        transform: translate(0);
+    }
+    100%{
+        transform: translate(-20px);
+    }
+    
+}

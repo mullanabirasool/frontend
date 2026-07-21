@@ -1,0 +1,23 @@
+p::first-line{
+    color: blue;
+}
+
+p::first-letter{
+    color: red;
+    font-size: 50px;
+}
+
+:where(p){
+    text-align: justify;
+}
+P::after{
+    content:'😃';
+}
+p::before{
+    content:'👏' ;
+}
+
+li::marker{
+    color: green;
+}
+

@@ -1,0 +1,18 @@
+:is(h1,h2){
+    font-size: 20px;
+}
+
+:where(p){
+    text-align: justify;
+}
+
+section:not(.skip){
+    background: orange;
+}
+button:disabled{
+    background: red;
+    color: white;
+}
+.card:has(img){
+    background:black;
+}

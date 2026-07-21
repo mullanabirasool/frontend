@@ -1,0 +1,25 @@
+a:visited{
+    color: green;
+}
+
+/* a:link{
+    color:purple;
+} */
+
+a:active{
+    color: black;
+}
+
+h1:hover{
+    cursor: pointer;
+    color: crimson;
+
+}
+ h1{
+    font-size: 50px;
+ }
+
+ input:focus{
+    caret-color: blue;
+ }
+

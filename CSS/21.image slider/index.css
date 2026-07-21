@@ -1,0 +1,40 @@
+
+div{
+    height:800px;
+    width: 800px;
+    background: black;
+    animation: slider 10s ease-in-out 1s infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+
+
+@keyframes slider{
+    0%{
+        background-image:url("https://i.pinimg.com/236x/5a/73/bf/5a73bf168f9e4f01e83bd8666f51298f.jpg");
+        
+    }
+    20%{
+         background-image:url("https://i.pinimg.com/236x/9c/52/e1/9c52e1ded1e1212106138a60b2d10e16.jpg");
+
+    }
+    40%{
+         background-image:url("https://i.pinimg.com/236x/2f/c7/0c/2fc70cfb7d59ccdd958ea5cdcd097743.jpg");
+    }
+    60%{
+         background-image:url("https://i.pinimg.com/236x/b6/ba/7e/b6ba7ee40e6f0936b956f940db6e77f4.jpg");
+    }
+    80%{
+         background-image:url("https://i.pinimg.com/736x/7c/97/30/7c9730de1b3a8aa2645e946ca9482f54.jpg");
+    }
+    100%{
+          background-image:url("https://i.pinimg.com/474x/6b/ce/c0/6bcec03586711242e47e96f930d752ed.jpg");
+    }
+ }

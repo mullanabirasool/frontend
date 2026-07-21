@@ -1,0 +1,26 @@
+h1{
+    color: crimson;
+    text-align: center;
+    text-decoration: overline;
+    text-decoration-style:double;
+    text-decoration-color: blue;
+    text-transform:capitalize;
+    text-shadow: 3px 3px 3px black;
+}
+
+p{
+    text-align: justify;
+    word-spacing: 10px;
+    letter-spacing: 2px;
+}
+
+input{
+text-overflow:ellipsis;
+}
+ div{
+    width: 300px;
+    border: 1px solid black;
+ }
+  div{
+    word-wrap:break-word;
+  }

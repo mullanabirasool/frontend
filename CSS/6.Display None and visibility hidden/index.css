@@ -1,0 +1,7 @@
+/* #box2{
+    display: none;
+} */
+
+#box2{
+    visibility: hidden;
+}

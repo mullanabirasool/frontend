@@ -1,0 +1,16 @@
+/* Descendent combinator*/
+div p{
+    color:green;
+}
+/* child CS combinator*/
+div>p{
+    background-color: black;
+}
+/* Adjacent sibling combinator*/
+div+p{
+    color: yellow;
+}
+/* general sibling combinator*/
+div~p{
+    text-align: center;
+}

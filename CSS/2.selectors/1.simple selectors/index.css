@@ -1,0 +1,22 @@
+
+/*element selectors */
+p{
+    color: red;
+}
+/*id selectors */
+#p1{
+    background-color: black;
+}
+/*class selectors */
+.pc1{
+    text-align: center;
+}
+/*grouping selectors */
+#sp1,b,.spc1{
+    font-size: 50px;
+    background-color: yellow;
+}
+/*universal selectors */
+*{
+    background-color: rgb(0, 238, 255);
+}

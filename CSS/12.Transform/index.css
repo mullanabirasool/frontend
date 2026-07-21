@@ -1,0 +1,24 @@
+/* */
+div{
+ height: 250px;
+    width: 250px;
+    background:teal;
+}
+/*rotate in clock or anti-clock wise direction  */
+/* div:hover{ 
+    transform: rotate(45deg);
+} */
+
+/* increse or decrease size of an element*/
+ /* div:hover{
+   transform: scale(1.5);
+} */
+
+/*change Angle of an element*/
+/* div:hover{
+    transform: skew(30deg);
+} */
+/*Change position of an element*/
+div:hover{
+   transform: translate(20px,20px);
+} 
